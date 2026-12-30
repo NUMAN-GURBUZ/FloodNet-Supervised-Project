@@ -1,0 +1,431 @@
+{
+  "dataset": "FloodNet Supervised v1.0 (Test Split)",
+  "num_test_images": 448,
+  "grid_sizes": [
+    4,
+    8,
+    16
+  ],
+  "models": {
+    "U-Net v2": {
+      "4x4": {
+        "model_name": "U-Net v2",
+        "grid_size": [
+          4,
+          4
+        ],
+        "num_images": 448,
+        "total_cells": 7168,
+        "metrics": {
+          "water_mae": 0.066455,
+          "water_rmse": 0.180514,
+          "building_flooded_mae": 0.007683,
+          "building_flooded_rmse": 0.038861,
+          "road_flooded_mae": 0.027179,
+          "road_flooded_rmse": 0.097613,
+          "impact_score_mae": 0.01944,
+          "impact_score_rmse": 0.044877,
+          "pearson_correlation": 0.828509,
+          "spearman_correlation": 0.698331,
+          "accuracy": 0.93192,
+          "macro_f1": 0.57324,
+          "cohens_kappa": 0.719887
+        },
+        "confusion_matrix": [
+          [
+            5910,
+            305,
+            0
+          ],
+          [
+            183,
+            770,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "Low": 0.960351,
+          "Medium": 0.759369,
+          "High": 0.0
+        },
+        "metadata": {
+          "weights": {
+            "w_water": 0.2,
+            "w_bld_flood": 0.45,
+            "w_road_flood": 0.35
+          },
+          "thresholds": {
+            "low_threshold": 0.15,
+            "high_threshold": 0.4
+          }
+        }
+      },
+      "8x8": {
+        "model_name": "U-Net v2",
+        "grid_size": [
+          8,
+          8
+        ],
+        "num_images": 448,
+        "total_cells": 28672,
+        "metrics": {
+          "water_mae": 0.067638,
+          "water_rmse": 0.20152,
+          "building_flooded_mae": 0.008105,
+          "building_flooded_rmse": 0.050185,
+          "road_flooded_mae": 0.027998,
+          "road_flooded_rmse": 0.112394,
+          "impact_score_mae": 0.020235,
+          "impact_score_rmse": 0.05166,
+          "pearson_correlation": 0.804629,
+          "spearman_correlation": 0.681267,
+          "accuracy": 0.931292,
+          "macro_f1": 0.67683,
+          "cohens_kappa": 0.727566
+        },
+        "confusion_matrix": [
+          [
+            23458,
+            1232,
+            2
+          ],
+          [
+            715,
+            3239,
+            16
+          ],
+          [
+            5,
+            0,
+            5
+          ]
+        ],
+        "per_class_f1": {
+          "Low": 0.960016,
+          "Medium": 0.767445,
+          "High": 0.30303
+        },
+        "metadata": {
+          "weights": {
+            "w_water": 0.2,
+            "w_bld_flood": 0.45,
+            "w_road_flood": 0.35
+          },
+          "thresholds": {
+            "low_threshold": 0.15,
+            "high_threshold": 0.4
+          }
+        }
+      },
+      "16x16": {
+        "model_name": "U-Net v2",
+        "grid_size": [
+          16,
+          16
+        ],
+        "num_images": 448,
+        "total_cells": 114688,
+        "metrics": {
+          "water_mae": 0.068461,
+          "water_rmse": 0.218015,
+          "building_flooded_mae": 0.008462,
+          "building_flooded_rmse": 0.061798,
+          "road_flooded_mae": 0.028706,
+          "road_flooded_rmse": 0.126772,
+          "impact_score_mae": 0.021086,
+          "impact_score_rmse": 0.058545,
+          "pearson_correlation": 0.784295,
+          "spearman_correlation": 0.684952,
+          "accuracy": 0.929068,
+          "macro_f1": 0.798601,
+          "cohens_kappa": 0.723875
+        },
+        "confusion_matrix": [
+          [
+            93552,
+            4710,
+            140
+          ],
+          [
+            2964,
+            12518,
+            201
+          ],
+          [
+            55,
+            65,
+            483
+          ]
+        ],
+        "per_class_f1": {
+          "Low": 0.959641,
+          "Medium": 0.759219,
+          "High": 0.676945
+        },
+        "metadata": {
+          "weights": {
+            "w_water": 0.2,
+            "w_bld_flood": 0.45,
+            "w_road_flood": 0.35
+          },
+          "thresholds": {
+            "low_threshold": 0.15,
+            "high_threshold": 0.4
+          }
+        }
+      }
+    },
+    "DeepLabV3+": {
+      "4x4": {
+        "model_name": "DeepLabV3+",
+        "grid_size": [
+          4,
+          4
+        ],
+        "num_images": 448,
+        "total_cells": 7168,
+        "metrics": {
+          "water_mae": 0.041851,
+          "water_rmse": 0.152556,
+          "building_flooded_mae": 0.006002,
+          "building_flooded_rmse": 0.03761,
+          "road_flooded_mae": 0.016565,
+          "road_flooded_rmse": 0.097729,
+          "impact_score_mae": 0.013299,
+          "impact_score_rmse": 0.041884,
+          "pearson_correlation": 0.884948,
+          "spearman_correlation": 0.881151,
+          "accuracy": 0.951032,
+          "macro_f1": 0.601365,
+          "cohens_kappa": 0.804378
+        },
+        "confusion_matrix": [
+          [
+            5943,
+            272,
+            0
+          ],
+          [
+            79,
+            874,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "Low": 0.971316,
+          "Medium": 0.832778,
+          "High": 0.0
+        },
+        "metadata": {
+          "weights": {
+            "w_water": 0.2,
+            "w_bld_flood": 0.45,
+            "w_road_flood": 0.35
+          },
+          "thresholds": {
+            "low_threshold": 0.15,
+            "high_threshold": 0.4
+          }
+        }
+      },
+      "8x8": {
+        "model_name": "DeepLabV3+",
+        "grid_size": [
+          8,
+          8
+        ],
+        "num_images": 448,
+        "total_cells": 28672,
+        "metrics": {
+          "water_mae": 0.042765,
+          "water_rmse": 0.167298,
+          "building_flooded_mae": 0.006241,
+          "building_flooded_rmse": 0.046484,
+          "road_flooded_mae": 0.017053,
+          "road_flooded_rmse": 0.102926,
+          "impact_score_mae": 0.013644,
+          "impact_score_rmse": 0.045932,
+          "pearson_correlation": 0.872842,
+          "spearman_correlation": 0.874396,
+          "accuracy": 0.948556,
+          "macro_f1": 0.643912,
+          "cohens_kappa": 0.801523
+        },
+        "confusion_matrix": [
+          [
+            23591,
+            1095,
+            6
+          ],
+          [
+            313,
+            3601,
+            56
+          ],
+          [
+            5,
+            0,
+            5
+          ]
+        ],
+        "per_class_f1": {
+          "Low": 0.970803,
+          "Medium": 0.831064,
+          "High": 0.12987
+        },
+        "metadata": {
+          "weights": {
+            "w_water": 0.2,
+            "w_bld_flood": 0.45,
+            "w_road_flood": 0.35
+          },
+          "thresholds": {
+            "low_threshold": 0.15,
+            "high_threshold": 0.4
+          }
+        }
+      },
+      "16x16": {
+        "model_name": "DeepLabV3+",
+        "grid_size": [
+          16,
+          16
+        ],
+        "num_images": 448,
+        "total_cells": 114688,
+        "metrics": {
+          "water_mae": 0.043364,
+          "water_rmse": 0.178809,
+          "building_flooded_mae": 0.006453,
+          "building_flooded_rmse": 0.055414,
+          "road_flooded_mae": 0.017519,
+          "road_flooded_rmse": 0.109592,
+          "impact_score_mae": 0.014028,
+          "impact_score_rmse": 0.050206,
+          "pearson_correlation": 0.861638,
+          "spearman_correlation": 0.859266,
+          "accuracy": 0.948033,
+          "macro_f1": 0.811272,
+          "cohens_kappa": 0.802328
+        },
+        "confusion_matrix": [
+          [
+            94269,
+            3997,
+            136
+          ],
+          [
+            1348,
+            13926,
+            409
+          ],
+          [
+            44,
+            26,
+            533
+          ]
+        ],
+        "per_class_f1": {
+          "Low": 0.97153,
+          "Medium": 0.82814,
+          "High": 0.634146
+        },
+        "metadata": {
+          "weights": {
+            "w_water": 0.2,
+            "w_bld_flood": 0.45,
+            "w_road_flood": 0.35
+          },
+          "thresholds": {
+            "low_threshold": 0.15,
+            "high_threshold": 0.4
+          }
+        }
+      }
+    }
+  },
+  "sensitivity_analysis_8x8": {
+    "Profile 1 (Life Safety / Rescue - Base)": {
+      "U-Net v2": {
+        "impact_score_mae": 0.0202,
+        "pearson_r": 0.8046,
+        "spearman_rho": 0.6813,
+        "accuracy": 93.13,
+        "macro_f1": 67.68,
+        "cohens_kappa": 0.7276
+      },
+      "DeepLabV3+": {
+        "impact_score_mae": 0.0136,
+        "pearson_r": 0.8728,
+        "spearman_rho": 0.8744,
+        "accuracy": 94.86,
+        "macro_f1": 64.39,
+        "cohens_kappa": 0.8015
+      }
+    },
+    "Profile 2 (Logistics / Evacuation)": {
+      "U-Net v2": {
+        "impact_score_mae": 0.0214,
+        "pearson_r": 0.7583,
+        "spearman_rho": 0.6798,
+        "accuracy": 91.98,
+        "macro_f1": 65.29,
+        "cohens_kappa": 0.6423
+      },
+      "DeepLabV3+": {
+        "impact_score_mae": 0.0142,
+        "pearson_r": 0.854,
+        "spearman_rho": 0.8764,
+        "accuracy": 94.38,
+        "macro_f1": 77.78,
+        "cohens_kappa": 0.7543
+      }
+    },
+    "Profile 3 (Equal Weights)": {
+      "U-Net v2": {
+        "impact_score_mae": 0.0252,
+        "pearson_r": 0.7961,
+        "spearman_rho": 0.6782,
+        "accuracy": 92.52,
+        "macro_f1": 57.58,
+        "cohens_kappa": 0.7276
+      },
+      "DeepLabV3+": {
+        "impact_score_mae": 0.0164,
+        "pearson_r": 0.8678,
+        "spearman_rho": 0.8713,
+        "accuracy": 94.49,
+        "macro_f1": 60.13,
+        "cohens_kappa": 0.8042
+      }
+    },
+    "Profile 4 (Building Dominant)": {
+      "U-Net v2": {
+        "impact_score_mae": 0.0161,
+        "pearson_r": 0.8184,
+        "spearman_rho": 0.679,
+        "accuracy": 95.91,
+        "macro_f1": 75.02,
+        "cohens_kappa": 0.6484
+      },
+      "DeepLabV3+": {
+        "impact_score_mae": 0.0111,
+        "pearson_r": 0.8774,
+        "spearman_rho": 0.8768,
+        "accuracy": 96.56,
+        "macro_f1": 76.12,
+        "cohens_kappa": 0.7149
+      }
+    }
+  }
+}

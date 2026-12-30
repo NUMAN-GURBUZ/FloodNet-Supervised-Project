@@ -1,0 +1,9 @@
+# Arayuzu (app.py) calistirmak icin gereken paketler - macOS / Apple Silicon
+streamlit
+torch
+torchvision
+numpy
+pillow
+matplotlib
+tqdm
+opencv-python-headless

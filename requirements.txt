@@ -1,0 +1,20 @@
+# FloodNet Project Bağımlılıkları
+
+# Veri İnceleme & İşleme
+numpy>=1.26
+pillow>=10.0
+matplotlib>=3.8
+tqdm>=4.66
+
+# Ön İşleme & Veri Artırma (Aşama 2 - C:\FloodNet_env ortamında kurulu)
+albumentations>=2.0.8
+opencv-python-headless>=4.9.0
+
+# Derin Öğrenme / PyTorch (C:\FloodNet_env ortamında kurulu ve GPU test edildi)
+# PyTorch 2.14.1+cu130
+# torchvision 0.29.1+cu130
+# Kurulum komutu:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+
+# Aşama 3 (Modelleme) için kullanılacak kütüphaneler:
+# segmentation-models-pytorch>=0.3.3

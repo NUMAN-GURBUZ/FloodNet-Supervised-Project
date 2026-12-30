@@ -1,0 +1,37 @@
+{
+  "python": "3.12.10",
+  "executable": "C:\\FloodNet_env\\Scripts\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.5.4",
+    "pillow": "13.0.0",
+    "matplotlib": "3.11.2",
+    "tqdm": "4.70.1",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "segmentation-models-pytorch": null,
+    "albumentations": "2.0.8",
+    "opencv-python": null
+  },
+  "nvidia": {
+    "available": true,
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+        "memory_mib": 4096,
+        "driver": "621.47",
+        "compute_capability": "8.6"
+      }
+    ],
+    "smi_header": "NVIDIA-SMI 621.47                 KMD Version: 621.47        CUDA UMD Version: 13.5"
+  },
+  "torch": {
+    "installed": true,
+    "version": "2.14.1+cu130",
+    "built_cuda": "13.0",
+    "cuda_available": true,
+    "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "cudnn": 92400,
+    "matmul_cpu_vs_gpu_close": true
+  }
+}

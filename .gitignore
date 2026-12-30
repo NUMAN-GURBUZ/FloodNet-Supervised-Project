@@ -1,0 +1,18 @@
+# Python / ortam
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+streamlit_pid.txt
+
+# Veri: ham veri ve 512x512 goruntuler repoya girmez (README, Adim 3)
+data/raw/
+data/processed/512/
+
+# Egitilmis modeller repoya girmez (README, Adim 2)
+results/checkpoints/
+*.pth
+
+# Zip paketleri
+*.zip

@@ -1,0 +1,87 @@
+{
+  "model": "UNet",
+  "parameters": 4318698,
+  "epochs_planned": 3,
+  "batch_size": 2,
+  "lr": 0.0001,
+  "amp": true,
+  "device": "cuda",
+  "peak_vram_mib": 959.37,
+  "best_epoch": 3,
+  "best_miou": 0.3124,
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 2.5928,
+      "val_loss": 2.2374,
+      "val_miou": 0.2452,
+      "val_mdice": 0.3514,
+      "val_accuracy": 0.605,
+      "val_precision": 0.3885,
+      "val_recall": 0.4089,
+      "epoch_time_sec": 447.13,
+      "peak_vram_mib": 959.37,
+      "per_class_iou": {
+        "0_Background": 0.0,
+        "1_Building-Flooded": 0.003965398812094446,
+        "2_Building-Non-Flooded": 0.26531152741739317,
+        "3_Road-Flooded": 3.7553248799832308e-06,
+        "4_Road-Non-Flooded": 0.3818829519308025,
+        "5_Water": 0.39207978247539405,
+        "6_Tree": 0.4531546117960874,
+        "7_Vehicle": 0.06466876971608833,
+        "8_Pool": 0.36872072812582946,
+        "9_Grass": 0.5225283747317311
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.2653,
+      "val_loss": 1.9911,
+      "val_miou": 0.3012,
+      "val_mdice": 0.4216,
+      "val_accuracy": 0.6865,
+      "val_precision": 0.4451,
+      "val_recall": 0.5059,
+      "epoch_time_sec": 409.6,
+      "peak_vram_mib": 959.37,
+      "per_class_iou": {
+        "0_Background": 0.0,
+        "1_Building-Flooded": 0.1698020417466742,
+        "2_Building-Non-Flooded": 0.28824893949668573,
+        "3_Road-Flooded": 2.5945836700317733e-05,
+        "4_Road-Non-Flooded": 0.43919850235818964,
+        "5_Water": 0.4993217279854488,
+        "6_Tree": 0.5328544472738106,
+        "7_Vehicle": 0.1714140941690053,
+        "8_Pool": 0.2847038113215551,
+        "9_Grass": 0.6268569986215352
+      }
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.0764,
+      "val_loss": 1.926,
+      "val_miou": 0.3124,
+      "val_mdice": 0.418,
+      "val_accuracy": 0.7268,
+      "val_precision": 0.4111,
+      "val_recall": 0.5307,
+      "epoch_time_sec": 442.8,
+      "peak_vram_mib": 959.37,
+      "per_class_iou": {
+        "0_Background": 1.9831863218516822e-05,
+        "1_Building-Flooded": 0.005320198270875709,
+        "2_Building-Non-Flooded": 0.3402065073513504,
+        "3_Road-Flooded": 0.00019646914922718723,
+        "4_Road-Non-Flooded": 0.5027838813514167,
+        "5_Water": 0.4741253718525787,
+        "6_Tree": 0.6049183416462562,
+        "7_Vehicle": 0.135570142480675,
+        "8_Pool": 0.36613452564929705,
+        "9_Grass": 0.6946592243733567
+      }
+    }
+  ],
+  "total_training_time_sec": 1676.98
+}

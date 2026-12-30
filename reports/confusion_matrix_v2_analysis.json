@@ -1,0 +1,115 @@
+{
+  "checkpoint": "results\\checkpoints\\best_unet_v2.pth",
+  "validation_analysis": {
+    "overall_accuracy": 0.7546,
+    "mIoU": 0.4483,
+    "mDice": 0.5899,
+    "macro_precision": 0.6539,
+    "macro_recall": 0.614,
+    "per_class_iou": {
+      "0_Background": 0.0,
+      "1_Building-Flooded": 0.664323405998785,
+      "2_Building-Non-Flooded": 0.44817845848585314,
+      "3_Road-Flooded": 0.3100096888381051,
+      "4_Road-Non-Flooded": 0.5594721140260885,
+      "5_Water": 0.5099927423811038,
+      "6_Tree": 0.41774746766298076,
+      "7_Vehicle": 0.38472853125675965,
+      "8_Pool": 0.4523341656870064,
+      "9_Grass": 0.7359961706298228
+    },
+    "per_class_dice": {
+      "0_Background": 0.0,
+      "1_Building-Flooded": 0.7983104769233413,
+      "2_Building-Non-Flooded": 0.6189547370487023,
+      "3_Road-Flooded": 0.4732937343586579,
+      "4_Road-Non-Flooded": 0.7175147397560058,
+      "5_Water": 0.6754903226579718,
+      "6_Tree": 0.5893115342347914,
+      "7_Vehicle": 0.5556735816045989,
+      "8_Pool": 0.6229064582709669,
+      "9_Grass": 0.8479237259639829
+    },
+    "flood_classes_confusion_breakdown": {
+      "1_Building-Flooded": {
+        "1_Building-Flooded": 91.7,
+        "2_Building-Non-Flooded": 3.16,
+        "9_Grass": 1.61,
+        "5_Water": 1.09,
+        "4_Road-Non-Flooded": 1.02,
+        "3_Road-Flooded": 0.72,
+        "6_Tree": 0.4,
+        "7_Vehicle": 0.14,
+        "8_Pool": 0.14
+      },
+      "3_Road-Flooded": {
+        "3_Road-Flooded": 57.5,
+        "5_Water": 33.05,
+        "9_Grass": 3.8,
+        "4_Road-Non-Flooded": 1.94,
+        "6_Tree": 1.89,
+        "2_Building-Non-Flooded": 1.46,
+        "1_Building-Flooded": 0.24,
+        "7_Vehicle": 0.12
+      }
+    }
+  },
+  "test_analysis": {
+    "overall_accuracy": 0.7612,
+    "mIoU": 0.4465,
+    "mDice": 0.5896,
+    "macro_precision": 0.6518,
+    "macro_recall": 0.6152,
+    "per_class_iou": {
+      "0_Background": 0.0,
+      "1_Building-Flooded": 0.6122842512367048,
+      "2_Building-Non-Flooded": 0.4747409852030189,
+      "3_Road-Flooded": 0.3256473501677988,
+      "4_Road-Non-Flooded": 0.5353353460749452,
+      "5_Water": 0.5181835598208739,
+      "6_Tree": 0.42628045315161917,
+      "7_Vehicle": 0.3923428272190382,
+      "8_Pool": 0.4335633146435593,
+      "9_Grass": 0.7463788656254392
+    },
+    "per_class_dice": {
+      "0_Background": 0.0,
+      "1_Building-Flooded": 0.7595239496596848,
+      "2_Building-Non-Flooded": 0.6438296486859543,
+      "3_Road-Flooded": 0.491303135975912,
+      "4_Road-Non-Flooded": 0.6973529886399339,
+      "5_Water": 0.6826362418020294,
+      "6_Tree": 0.5977512377873188,
+      "7_Vehicle": 0.5635721598863328,
+      "8_Pool": 0.6048750134923205,
+      "9_Grass": 0.854773131210718
+    },
+    "flood_classes_confusion_breakdown": {
+      "1_Building-Flooded": {
+        "1_Building-Flooded": 87.84,
+        "2_Building-Non-Flooded": 6.24,
+        "9_Grass": 1.4,
+        "5_Water": 1.39,
+        "4_Road-Non-Flooded": 1.26,
+        "3_Road-Flooded": 1.21,
+        "6_Tree": 0.47,
+        "7_Vehicle": 0.1,
+        "8_Pool": 0.1
+      },
+      "3_Road-Flooded": {
+        "3_Road-Flooded": 64.99,
+        "5_Water": 24.81,
+        "9_Grass": 4.17,
+        "4_Road-Non-Flooded": 2.68,
+        "6_Tree": 2.42,
+        "1_Building-Flooded": 0.46,
+        "2_Building-Non-Flooded": 0.24,
+        "7_Vehicle": 0.19
+      }
+    }
+  },
+  "figures": {
+    "val_confusion_matrix": "C:\\Users\\numan\\OneDrive\\Desktop\\Görüntü_İşleme_Sel\\FloodNet-Project\\results\\figures\\confusion_matrix_v2_val.png",
+    "test_confusion_matrix": "C:\\Users\\numan\\OneDrive\\Desktop\\Görüntü_İşleme_Sel\\FloodNet-Project\\results\\figures\\confusion_matrix_v2_test.png"
+  }
+}
